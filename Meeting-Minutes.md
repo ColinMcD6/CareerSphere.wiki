@@ -4,7 +4,7 @@
 ## Table of Contents
 
 | Sprint | Meetings |
-|----------|-------------------|
+|--------|----------|
 | Sprint 1 | [Meeting Minutes 1](#meeting-minutes-1) |
 
 --------------------------------------------------------------------------------------------------------------
@@ -16,9 +16,9 @@
 
 **Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Sudipta Dip, Bryce Erichsen, AJ Manigque, Colin McDonell  
 
-## Project Options and Features Discussed
+Project Options and Features Discussed:
 
-### 1. Mental Health App  
+1. **Mental Health App**  
 - **Core Features**:  
   - **Differentiation between nurse and patient**: Separate APIs for different roles.  
   - **Nurse scheduling**: Nurses can set their availability, specialties, and appointment rates.  
@@ -28,7 +28,7 @@
   - **Rating system**: Patients rate their sessions for feedback.  
   - **Self-training workouts**: Personalized AI trainer for mindfulness, training, and diet.  
 
-### 2. Job Application Platform  
+2. **Job Application Platform**  
 - **Core Features**:  
   - **Role differentiation**: Separate APIs for employers and employees.  
   - **Employer portal**: Employers create jobs, view applicants, and schedule interviews.  
@@ -37,7 +37,7 @@
   - **Referral networking**: Employees can connect for job referrals.  
   - **AI resume writer**: Assistance with resume creation through an AI-powered tool or FAQ chat.  
 
-### 3. Betting System  
+3. **Betting System**  
 - **Core Features**:  
   - **Account creation**: Users create accounts with wallets and tokens.  
   - **Social gaming**: Users set up groups to play betting games together.  
@@ -45,7 +45,7 @@
   - **Betting games**: Games like rock-paper-scissors, coin flip, blackjack, and dice roll.  
   - **Event creation**: Users can set up events or games to bet on.  
 
-### 4. Pokémon Battling System  
+4. **Pokémon Battling System**  
 - **Core Features**:  
   - **Pokémon index**: Complete list of Pokémon with stats, moves, and maps.  
   - **Team building**: Users create custom teams of Pokémon.  
@@ -53,6 +53,6 @@
   - **Visuals**: Display Pokémon cards, stats, and moves during the battle.  
   - **Competitive play**: Users can compete in battles and track rankings.  
 
-## Action Items
+Action Items
 - Sudipta to email TA to book an appointment to discuss the project ASAP.
-- Sukhmeet to setup the Meeting mInutes page on GitHub WiKi and put meeting minutes for today.
+- Sukhmeet to set up the Meeting Minutes page on GitHub Wiki and add meeting minutes for today.
