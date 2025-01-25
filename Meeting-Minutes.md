@@ -8,7 +8,7 @@
 | Date               | Time               |
 |--------------------|--------------------|
 | [January 18th, 2025](#jan18) | 5:00pm - 6:15pm |
-
+| [January 24th, 2025](#jan24) | 7:00pm - 9:00pm |
 ----------------------------
 
 #### <a name="jan18"></a>[January 18th, 2025](#jan18)
@@ -51,3 +51,52 @@
 ****Action Items****
 - Sudipta to email TA to book an appointment to discuss the project ASAP.
 - Sukhmeet to set up the Meeting Minutes page on GitHub Wiki and add meeting minutes for today.
+
+#### <a name="jan24"></a>[January 24th, 2025](#jan24)
+
+**Date**: Jan 24th, 2025  **Time**: 7:00pm - 9:00pm  
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Sudipta Dip, Bryce Erichsen, AJ Manigque, Colin McDonell
+
+**Project Discussion**
+- Decided on job application website
+- Discussed features for application. Below are the preliminary features and user stories of the app
+
+**Features**
+1. ***Account Management*** 
+- As a candidate, I should be able to edit my update personal information 
+- As a candidate, I want to add skills, education and work experience so that I can 
+- As an employer, I want to describe my company, so candidates are attracted to apply to my company 
+2. ***Employer/Candidate Portal***
+- Candidates can apply for jobs 
+    - As a candidate, I should be able to apply for my preferred job 
+    - As a candidate, I should see the status of my applications
+    - As a candidate, I should be able to save a job posting 
+- Employers can post jobs 
+    - As an employer, I should be able to post a job posting visible to candidates 
+    - As an employer, I should be able to track and access candidates who have applied so that I can quickly select the best candidates for interviews. 
+3. ***Search engine*** 
+- As a candidate, I should be able to search for job posting only for my preferred positions 
+- As a candidate, I should be able to search for a specific employer by typing a partial name of them 
+- As an employer, I should be able to search job seekers who has my preferred skillset 
+- As an employer, I should be able to filter job seekers who has previously applied to my posted jobs 
+4. ***Recommendation engine***
+- As a candidate, I should be recommended job postings that fit my skills  
+- As a candidate, I should be recommended job postings that match my other applications.
+- As a user, I should be recommended to other users who have similar interests or background.
+5. ***Notifications*** 
+- As a user, I should be able to see when job postings I interacted with are updated 
+6. ***Interview scheduling***
+- As an employer, I should be able to propose an interview time with a candidate 
+- As a candidate I should be able to accept or reject the proposed interview time 
+7. ***Forum***
+- As a candidate, I should be able to ask questions about a job posting 
+- As an employer, I should be able to respond to the questions posted about my job 
+8. ***Live Quizzing event*** 
+- As an employer, I want to create and post live quizzes tailored to the skills required for the job. 
+- As an employer, I should be able to see results and ranking users on leaderboard to be able to identify the qualified candidates.
+- As a candidate I want to be able to join and participate in a quiz so I can demonstrate my skills and knowledge 
+9. ***Messaging*** 
+- As a user, I want to be able to message (chat) other users. 
+
+***Tech Stack***
+- Decided on MERN stack for now
