@@ -103,7 +103,6 @@
 - Decided on MERN stack for now
 
 #### <a name="jan26"></a>[January 26th, 2025](#jan26)
-## Jan 26th minutes
 Discussing proposal and presentation
 
 We needed to select a leader, as well as a name for the project. 
