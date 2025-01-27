@@ -9,6 +9,7 @@
 |--------------------|--------------------|
 | [January 18th, 2025](#jan18) | 5:00pm - 6:15pm |
 | [January 24th, 2025](#jan24) | 7:00pm - 9:00pm |
+| [January 26th, 2025](#jan26) | 5:00pm - 6:30pm |
 ----------------------------
 
 #### <a name="jan18"></a>[January 18th, 2025](#jan18)
@@ -101,8 +102,9 @@
 ***Tech Stack***
 - Decided on MERN stack for now
 
-
-## Jan 26th, 6:00 pm
+#### <a name="jan26"></a>[January 26th, 2025](#jan26)
+## Jan 26th minutes
+Discussing proposal and presentation
 
 We needed to select a leader, as well as a name for the project. 
 
