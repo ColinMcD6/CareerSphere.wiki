@@ -1,4 +1,4 @@
-# COMP 4350 Proposal 
+# CareerSphere
 
 ## Vision Statement 
 
