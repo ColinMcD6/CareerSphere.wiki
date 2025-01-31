@@ -10,6 +10,7 @@
 | [January 18th, 2025](#jan18) | 5:00pm - 6:15pm |
 | [January 24th, 2025](#jan24) | 7:00pm - 9:00pm |
 | [January 26th, 2025](#jan26) | 5:00pm - 6:30pm |
+| [January 30th, 2025](#jan30) | 7:00pm - 8:30pm |
 ----------------------------
 
 #### <a name="jan18"></a>[January 18th, 2025](#jan18)
@@ -126,3 +127,26 @@ Each person will fill out their own slides and write themselves a short script t
 We changed some of the user stories to fit a longer format "As a ___ I should be able to ___ because ___" instead of "As a ___ I should be able to ___". 
 
 
+#### <a name="jan30"></a>[January 30th, 2025](#jan30)
+
+**Date**: Jan 30th, 2025  **Time**: 7:00pm - 8:30pm  
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Sudipta Dip, Bryce Erichsen, AJ Manigque, Colin McDonell  
+
+1. ***Architecture Diagram***  
+   - A draft of the block diagram was prepared based on the rubric given on the UM Learn, prior to the meeting
+   - Each member of the team gave feedback and the block diagram was finalized
+
+2. ***Task Distribution and PLan Timeline***  
+   - Using Excel's timeline feature, a Task timeline was made along with milestones for Sprints and Tasks based on the rubrics of the individual sprints
+   - Issues were also created on GitHub for all the additional tasks and have been labelled for the Sprint order
+
+3. ***Proposal Document***  
+   - Vision Statement, Project Summary and Stakeholder were reviewed and finalized
+   - Features and User stories were also reviewed and finalized, and the documents was saved for submission
+
+4. ***GitHub Issues for User Stories***  
+   - Team prepared for issues for all the user stories and features 
+
+****Action Items****
+- Sukhmeet to set up the Sprint 1 Evaluation Meeting with the TA and send him an email invitation.
+- Sudipta to add meeting minutes for the meeting.
