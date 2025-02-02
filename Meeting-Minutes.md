@@ -157,6 +157,7 @@ We changed some of the user stories to fit a longer format "As a ___ I should be
 **Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Sudipta Dip, Bryce Erichsen, AJ Manigque, Colin McDonell, Shayan Daneshvar
 
 _**Sprint Evaluation Discussion and Comments**_
+
 **Architecture Diagram**
 - Remove DOA
 - Change "Control Layer" to "Interface"
