@@ -156,7 +156,7 @@ We changed some of the user stories to fit a longer format "As a ___ I should be
 **Date**: Jan 31th, 2025  **Time**: 1:00pm - 1:50pm  
 **Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Sudipta Dip, Bryce Erichsen, AJ Manigque, Colin McDonell, Shayan Daneshvar
 
-##### Sprint Evaluation Discussion and Comments #####
+_**Sprint Evaluation Discussion and Comments**_
 **Architecture Diagram**
 - Remove DOA
 - Change "Control Layer" to "Interface"
