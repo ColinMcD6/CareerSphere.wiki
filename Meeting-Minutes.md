@@ -11,6 +11,7 @@
 | [January 24th, 2025](#jan24) | 7:00pm - 9:00pm |
 | [January 26th, 2025](#jan26) | 5:00pm - 6:30pm |
 | [January 30th, 2025](#jan30) | 7:00pm - 8:30pm |
+| [Sprint 1 Evaluation](#jan31)| 1:00pm - 1:50pm |
 ----------------------------
 
 #### <a name="jan18"></a>[January 18th, 2025](#jan18)
@@ -150,3 +151,32 @@ We changed some of the user stories to fit a longer format "As a ___ I should be
 ****Action Items****
 - Sukhmeet to set up the Sprint 1 Evaluation Meeting with the TA and send him an email invitation.
 - Sudipta to add meeting minutes for the meeting.
+
+#### <a name="jan31"></a>[Sprint 1 Evaluation](#jan31)
+**Date**: Jan 31th, 2025  **Time**: 1:00pm - 1:50pm  
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Sudipta Dip, Bryce Erichsen, AJ Manigque, Colin McDonell, Shayan Daneshvar
+
+##### Sprint Evaluation Discussion and Comments #####
+**Architecture Diagram**
+- Remove DOA
+- Change "Control Layer" to "Interface"
+- Remove "Middle Layer" because it is part of framework
+- Remove "API Error"
+- No need to specify framework
+
+**Database**
+- MongoDB is not ACID compliant. Shayan stated that in the real-world we would need an ACID compliant database but for the project we can stick with MongoDB.
+- Suggested CouchbaseDB
+
+**Github**
+- Commit messages should not use past tense
+- Determine if we can link commits to issues
+
+**Notifications Feature**
+- Trivial to implement so should not be listed as a core feature
+- Firebase could be used to add this feature
+
+**Issues**
+- Core features for Sprint 2 need to be broken down into tasks
+- Use Code Spike label for research task
+- Candidate and Employer Portal should be two different features.
