@@ -182,3 +182,8 @@ _**Sprint Evaluation Discussion and Comments**_
 - Core features for Sprint 2 need to be broken down into tasks
 - Use Code Spike label for research task
 - Candidate and Employer Portal should be two different features.
+
+#### <a name="feb3"></a>[February 3rd, 2025](#feb3)
+
+**Date**: Jan 24th, 2025  **Time**: 7:00pm - 9:00pm  
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Sudipta Dip, Bryce Erichsen, AJ Manigque, Colin McDonell
