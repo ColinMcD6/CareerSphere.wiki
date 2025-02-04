@@ -188,21 +188,23 @@ _**Sprint Evaluation Discussion and Comments**_
 **Date**: Feb 3rd, 2025  **Time**: 9:00pm - 9:30pm  
 **Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Sudipta Dip, Bryce Erichsen, AJ Manigque, Colin McDonell
 
-Assigning roles for Sprint 2. First week of Sprint 2 will be dedicated to relearning and research.
+Assigning roles for Sprint 2. First week of Sprint 2 will be dedicated to relearning and research. Any unknown sections should have a dedicated code spike issue.
 
-** Frontend**
+**Frontend**
+In charge of formatting the basic frontend structure.
 - Ethan Lapkin
 - Colin McDonell
 - Sudipta Dip
 
-** Backend **
+**Backend**
+In charge of determine what kind of data should be stored in the backend.
 - AJ Manigque
 - Sukhmeet Singh Hora
 - Bryce Erichsen
 
-** Sequence Diagrams **
+**Sequence Diagrams**
 - Sukhmeet Singh Hora
 - Bryce Erichsen
 
-** CI/CD Planning **
+**CI/CD Planning**
 - Colin McDonell
