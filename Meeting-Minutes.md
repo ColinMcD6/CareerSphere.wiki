@@ -185,5 +185,24 @@ _**Sprint Evaluation Discussion and Comments**_
 
 #### <a name="feb3"></a>[February 3rd, 2025](#feb3)
 
-**Date**: Jan 24th, 2025  **Time**: 7:00pm - 9:00pm  
+**Date**: Feb 3rd, 2025  **Time**: 9:00pm - 9:30pm  
 **Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Sudipta Dip, Bryce Erichsen, AJ Manigque, Colin McDonell
+
+Assigning roles for Sprint 2. First week of Sprint 2 will be dedicated to relearning and research.
+
+** Frontend**
+- Ethan Lapkin
+- Colin McDonell
+- Sudipta Dip
+
+** Backend **
+- AJ Manigque
+- Sukhmeet Singh Hora
+- Bryce Erichsen
+
+** Sequence Diagrams **
+- Sukhmeet Singh Hora
+- Bryce Erichsen
+
+** CI/CD Planning **
+- Colin McDonell
