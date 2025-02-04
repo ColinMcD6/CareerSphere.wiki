@@ -12,6 +12,7 @@
 | [January 26th, 2025](#jan26) | 5:00pm - 6:30pm |
 | [January 30th, 2025](#jan30) | 7:00pm - 8:30pm |
 | [Sprint 1 Evaluation](#jan31)| 1:00pm - 1:50pm |
+| [February 3rd, 2025](#feb3)  | 9:00pm - 9:30pm |
 ----------------------------
 
 #### <a name="jan18"></a>[January 18th, 2025](#jan18)
