@@ -13,6 +13,7 @@
 | [January 30th, 2025](#jan30) | 7:00pm - 8:30pm |
 | [Sprint 1 Evaluation](#jan31)| 1:00pm - 1:50pm |
 | [February 3rd, 2025](#feb3)  | 9:00pm - 9:30pm |
+| [February 10th, 2025](#feb10)  | 4:00pm - 5:00pm |
 ----------------------------
 
 #### <a name="jan18"></a>[January 18th, 2025](#jan18)
@@ -208,3 +209,24 @@ In charge of determine what kind of data should be stored in the backend.
 
 **CI/CD Planning**
 - Colin McDonell
+
+#### <a name="feb10"></a>[February 10th, 2025](#feb10)
+**Date**: Feb 10th, 2025  **Time**: 4:00pm - 5:00pm  
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Sudipta Dip, Bryce Erichsen, AJ Manigque, Colin McDonell, Shayan Daneshvar
+
+**Project Discussion**
+
+We planned to ask the TA or professor how our project should be hosted (Live on AWS, or just run locally on aviary using docker container).  
+We Agreed that 3 of us will upload example MERN projects that we have been working on to different branches on Github.  
+Discussed and shared the following learning resource https://www.youtube.com/watch?v=NR2MJk9C1Js , which is about a MERN stack implementation.
+
+**Assigned Features**
+
+We assigned implementing the various features for sprint 2 to different team members
+
+- Employer Portal : Bryce and Sudip
+- Candidate Portal : Colin and AJ
+- Account Management : Ethan and Sukhmeet
+
+
+
