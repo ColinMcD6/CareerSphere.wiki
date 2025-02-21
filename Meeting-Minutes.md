@@ -15,14 +15,6 @@
 | [Sprint 1 Evaluation](#jan31)| 1:00pm - 1:50pm |
 ----------------------------
 
-### <a name="Sprint2"></a>[Sprint 2](#Sprint2)
-| Date               | Time               |
-|--------------------|--------------------|
-| [February 3rd, 2025](#feb3)  | 9:00pm - 9:30pm |
-| [February 10th, 2025](#feb10)  | 4:00pm - 5:00pm |
-| [February 19th, 2025](#feb19)  | 6:00pm - 6:30pm |
-----------------------------
-
 #### <a name="jan18"></a>[January 18th, 2025](#jan18)
 
 **Date**: Jan 18th, 2025  **Time**: 5:00pm - 6:15pm  
@@ -190,6 +182,15 @@ _**Sprint Evaluation Discussion and Comments**_
 - Core features for Sprint 2 need to be broken down into tasks
 - Use Code Spike label for research task
 - Candidate and Employer Portal should be two different features.
+
+--------------------------------------------------------------------------------------------------------------
+### <a name="Sprint2"></a>[Sprint 2](#Sprint2)
+| Date               | Time               |
+|--------------------|--------------------|
+| [February 3rd, 2025](#feb3)  | 9:00pm - 9:30pm |
+| [February 10th, 2025](#feb10)  | 4:00pm - 5:00pm |
+| [February 19th, 2025](#feb19)  | 6:00pm - 6:30pm |
+----------------------------
 
 #### <a name="feb3"></a>[February 3rd, 2025](#feb3)
 
