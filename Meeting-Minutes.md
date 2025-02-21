@@ -1,6 +1,7 @@
 # Table of Contents
 
 * [Sprint 1](#Sprint1)
+* [Sprint 2](#Sprint2)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -12,6 +13,11 @@
 | [January 26th, 2025](#jan26) | 5:00pm - 6:30pm |
 | [January 30th, 2025](#jan30) | 7:00pm - 8:30pm |
 | [Sprint 1 Evaluation](#jan31)| 1:00pm - 1:50pm |
+----------------------------
+
+### <a name="Sprint2"></a>[Sprint 2](#Sprint2)
+| Date               | Time               |
+|--------------------|--------------------|
 | [February 3rd, 2025](#feb3)  | 9:00pm - 9:30pm |
 | [February 10th, 2025](#feb10)  | 4:00pm - 5:00pm |
 | [February 19th, 2025](#feb19)  | 6:00pm - 6:30pm |
