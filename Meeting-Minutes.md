@@ -14,6 +14,7 @@
 | [Sprint 1 Evaluation](#jan31)| 1:00pm - 1:50pm |
 | [February 3rd, 2025](#feb3)  | 9:00pm - 9:30pm |
 | [February 10th, 2025](#feb10)  | 4:00pm - 5:00pm |
+| [February 19th, 2025](#feb19)  | 6:00pm - 6:30pm |
 ----------------------------
 
 #### <a name="jan18"></a>[January 18th, 2025](#jan18)
@@ -211,6 +212,7 @@ In charge of determine what kind of data should be stored in the backend.
 - Colin McDonell
 
 #### <a name="feb10"></a>[February 10th, 2025](#feb10)
+
 **Date**: Feb 10th, 2025  **Time**: 4:00pm - 5:00pm  
 **Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Sudipta Dip, Bryce Erichsen, AJ Manigque, Colin McDonell, Shayan Daneshvar
 
@@ -228,5 +230,28 @@ We assigned implementing the various features for sprint 2 to different team mem
 - Candidate Portal : Colin and AJ
 - Account Management : Ethan and Sukhmeet
 
+#### <a name="feb19"></a>[February 19th, 2025](#feb19)
 
+**Date**: Feb 19th, 2025  **Time**: 6:00pm - 6:30pm  
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Sudipta Dip, Bryce Erichsen, AJ Manigque, Colin McDonell
 
+**Project Updates**
+- Since the last meeting: Colin, Bryce and Sukhmeet created an initial test MERN stack. Further from there it was decided to create separate branch for each feature (fronted and backend by the team members working on it) and the MERN stack setup was added to development branch from which every other branch would be made.
+- Ethan has made frontend components for account management.
+- Sukhmeet has made backends apis for login, signup, logout, resetPass, getUser and UpdateUser details.
+- Bryce has started to create backend for Employer Portal (create job postings).
+- Sudip and Bryce discussed about flow for Employer Portal and Sudip is working on frontend.
+- Colin and AJ have started working on Candidate Portal
+
+**Documentation and Sprint 2 Work Updates and Responsibilities**
+- Sukhmeet shared that he is using openUML to create sequence diagrams. Everyone is responsible to send flow (as text) and then Sukhmeet will create sequence diagrams.
+- Colin has started to work on CI. Everyone is responsible to help and write tests.
+- Sukhmeet and Ethan responsible for Test Plan Procedure. Rest team members who available to help (to be decided in next meeting).
+
+**Next Action Items**
+- Ethan and Sukhmeet to meet and complete account management feature. 
+- Colin, AJ, Bryce and Sudip to meet to discuss and clarify apis and flow.
+
+**Next Meeting**
+- Internal deadline to finish feature task work is Saturday and the next meeting is also then.
+- Responsibilities will be further divided for tests, documentation and CI.
