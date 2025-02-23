@@ -271,17 +271,17 @@ We assigned implementing the various features for sprint 2 to different team mem
 
 **Project Updates**
 - **Account Management**:
--- Basic functionality complete
--- Shows errors as alerts, change in next sprint to show in UI
+  - Basic functionality complete
+  - Shows errors as alerts, change in next sprint to show in UI
 - **Employer/Candidate Portals**
--- Uploading and downloading resumes works
--- Views completed for viewing job postings, job posting, creating job posting
+  - Uploading and downloading resumes works
+  - Views completed for viewing job postings, job posting, creating job posting
 
 **Action Items**
 - Write branching strategy document - Ethan
 - Continuous Integration:
--- Test Plan Document - Colin
--- Write Unit Tests and Integration Tests - Sudip
+  - Test Plan Document - Colin
+  - Write Unit Tests and Integration Tests - Sudip
 - Complete frontend and backend for portals - Bryce, AJ, Sukhmeet
 - Sequence Diagrams - Sukhmeet
 
