@@ -190,6 +190,7 @@ _**Sprint Evaluation Discussion and Comments**_
 | [February 3rd, 2025](#feb3)  | 9:00pm - 9:30pm |
 | [February 10th, 2025](#feb10)  | 4:00pm - 5:00pm |
 | [February 19th, 2025](#feb19)  | 6:00pm - 6:30pm |
+| [February 22nd, 2025](#feb22) | 6:00pm - 7:00 pm |
 ----------------------------
 
 #### <a name="feb3"></a>[February 3rd, 2025](#feb3)
@@ -262,3 +263,30 @@ We assigned implementing the various features for sprint 2 to different team mem
 **Next Meeting**
 - Internal deadline to finish feature task work is Saturday and the next meeting is also then.
 - Responsibilities will be further divided for tests, documentation and CI.
+
+#### <a name="feb22"></a>[February 22th, 2025](#feb22)
+
+**Date**: Feb 22th, 2025  **Time**: 6:00pm - 7:00pm  
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Sudipta Dip, Bryce Erichsen, AJ Manigque, Colin McDonell
+
+**Project Updates**
+- **Account Management**:
+-- Basic functionality complete
+-- Shows errors as alerts, change in next sprint to show in UI
+- **Employer/Candidate Portals**
+-- Uploading and downloading resumes works
+-- Views completed for viewing job postings, job posting, creating job posting
+
+**Action Items**
+- Write branching strategy document - Ethan
+- Continuous Integration:
+-- Test Plan Document - Colin
+-- Write Unit Tests and Integration Tests - Sudip
+- Complete frontend and backend for portals - Bryce, AJ, Sukhmeet
+- Sequence Diagrams - Sukhmeet
+
+**Next Meeting**: Tuesday February 25, 2025
+- Merge branches to main
+- Plan sprint evaluation meeting
+- Run tests
+
