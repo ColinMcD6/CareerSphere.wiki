@@ -290,3 +290,26 @@ We assigned implementing the various features for sprint 2 to different team mem
 - Plan sprint evaluation meeting
 - Run tests
 
+#### <a name="feb25"></a>[February 25th, 2025](#feb25)
+
+**Date**: Feb 25th, 2025  **Time**: 6:30pm - 7:30pm  
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Bryce Erichsen, AJ Manigque, Colin McDonell
+
+**Project Updates**
+- Testing framework is up and working, automated testing is also functional
+- tests for the features still need to be written but can use the framework
+- candidate portal and employer portal are nearly functional but have some integration issues regarding the API returns
+
+**Action Items**
+- need to write 30 unit tests, 10 per feature, focused on backend
+- fix issues with portal integration
+- pending question of what rubric considers a "bug"
+- assign writing tests between members
+
+***Test assignment***
+- Account Management: Sukhmeet and Ethan
+- Candidate Portal: Colin and AJ
+- Employer Portal: Bryce and Sudip
+
+**Next meeting**
+Thursday Feb 27, 7:30pm
