@@ -191,6 +191,7 @@ _**Sprint Evaluation Discussion and Comments**_
 | [February 10th, 2025](#feb10)  | 4:00pm - 5:00pm |
 | [February 19th, 2025](#feb19)  | 6:00pm - 6:30pm |
 | [February 22nd, 2025](#feb22) | 6:00pm - 7:00 pm |
+| [February 25th, 2025](#feb25) | 6:30pm - 7:30 pm |
 ----------------------------
 
 #### <a name="feb3"></a>[February 3rd, 2025](#feb3)
