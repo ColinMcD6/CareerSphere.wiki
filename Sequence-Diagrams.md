@@ -3,7 +3,7 @@
 ## User Story: 
 
 ### Sign-Up for Site
-As a user, I want to sign up with my email and password so that I can create an account.
+As a user, I want to sign up with my email and password so that I can create an account. (Here: Email Service refers to RESEND API used to send email)
 
 ![Sign Up For Site Flow](https://github.com/ColinMcD6/CareerSphere/blob/6ad0b08b9c23b94ea6e62e96e682c6fde90d1ca2/documentation/Sequence%20Diagrams/SIGNUP%20FLOW-%20POST%20%3Aauth%3Asignup.png)
 
@@ -13,7 +13,7 @@ As a user, I want to be able to login so I can access the website.
 ![Log In Flow](https://github.com/ColinMcD6/CareerSphere/blob/6ad0b08b9c23b94ea6e62e96e682c6fde90d1ca2/documentation/Sequence%20Diagrams/LOGIN%20FLOW-%20POST%20%3Aauth%3Alogin.png)
 
 ### Reset Password
-As a user, I want to be able to reset my password in case I forget it
+As a user, I want to be able to reset my password in case I forget it. (Here: Email Service refers to RESEND API used to send email)
 
 ![Reset Password Flow](https://github.com/ColinMcD6/CareerSphere/blob/6ad0b08b9c23b94ea6e62e96e682c6fde90d1ca2/documentation/Sequence%20Diagrams/FORGOT%20%20(POST%20%3Aauth%3Apassword%3Aforgot)%20AND%20RESET%20PASSWORD%20(POST%20%3Aauth%3Apassword%3Areset)%20FLOW.png)
 
