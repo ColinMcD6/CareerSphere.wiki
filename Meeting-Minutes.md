@@ -192,6 +192,7 @@ _**Sprint Evaluation Discussion and Comments**_
 | [February 19th, 2025](#feb19)  | 6:00pm - 6:30pm |
 | [February 22nd, 2025](#feb22) | 6:00pm - 7:00 pm |
 | [February 25th, 2025](#feb25) | 6:30pm - 7:30 pm |
+| [February 28th, 2025](#feb25) | 1:00pm - 1:30 pm |
 ----------------------------
 
 #### <a name="feb3"></a>[February 3rd, 2025](#feb3)
@@ -314,3 +315,30 @@ We assigned implementing the various features for sprint 2 to different team mem
 
 **Next meeting**
 Thursday Feb 27, 7:30pm
+
+#### <a name="feb28"></a>[February 28th, 2025](#feb28)
+
+**Date**: Feb 28th, 2025  **Time**: 1:00pm - 1:30pm  
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Bryce Erichsen, AJ Manigque, Colin McDonell, Shayan Daneshvar
+
+_**Sprint 2 Evaluation Discussion and Comments**_
+
+**UI Fixes**
+- Minimize button should disappear if screen size is large
+- Fix margins between header and body
+
+**Access Control**
+- Consider the following methods to display access control for users using the application
+1. Role-Based Access Control (RBAC): Users can only access certain features and data needed based on their role. For example, employers have access to creating job postings and viewing job postings they have created. Employers have no need to view all job postings from other employers nor do they need to apply for job posting.
+2. Attribute-Based Access Control (ABAC): Uses logical/conditional statements based on the attributes a user has. If certain conditions are met, the application will be present to the user. For example, users can apply and view job postings. If said user is given enough clearance, they can also have access to creating job postings.
+
+**Tracking**
+- Come up with a point system using Fibonacci numbers to determine the amount of work needed for a single task
+- New improvements/issues to a feature should either be done immediately or backlogged for a later sprint
+
+
+
+
+
+ 
+
