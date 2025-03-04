@@ -348,7 +348,7 @@ _**Sprint 2 Evaluation Discussion and Comments**_
 #### <a name="march3"></a>[March 3rd, 2025](#march3)
 
 **Date**: March 3rd, 2025  **Time**: 6:00pm - 7:00pm  
-**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Bryce Erichsen, AJ Manigque, Colin McDonell
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Bryce Erichsen, AJ Manigque, Colin McDonell, Sudipta Dip
 
 _**Sprint 3 preliminary Planning**_
 
