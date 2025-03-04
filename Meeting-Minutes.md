@@ -2,6 +2,7 @@
 
 * [Sprint 1](#Sprint1)
 * [Sprint 2](#Sprint2)
+* [Sprint 3](#Sprint3)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -337,6 +338,29 @@ _**Sprint 2 Evaluation Discussion and Comments**_
 - New improvements/issues to a feature should either be done immediately or backlogged for a later sprint
 
 
+--------------------------------------------------------------------------------------------------------------
+### <a name="Sprint3"></a>[Sprint 3](#Sprint3)
+| Date               | Time               |
+|--------------------|--------------------|
+| [March 3rd, 2025](#march3) | 6:00pm - 7:00pm |
+----------------------------
+
+#### <a name="march3"></a>[March 3rd, 2025](#march3)
+
+**Date**: March 3rd, 2025  **Time**: 6:00pm - 7:00pm  
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Bryce Erichsen, AJ Manigque, Colin McDonell
+
+_**Sprint 3 preliminary Planning**_
+
+- Added weighted Fibonacci values to Tasks 
+- Decided on features to implement for sprint 3
+- Agreed to meet up tomorrow in class and ask professor questions about technical presentation requirements.
+- Assigned roles to different features:
+  - Finish up Candidate and Employer Portal – AJ 
+  - Search Engine and Unit Testing – Sudip 
+  - Recommendation Engine and Unit Testing – Ethan 
+  - Quizes - Sukhmeet & Bryce 
+  - Docker Production Environment – Colin 
 
 
 
