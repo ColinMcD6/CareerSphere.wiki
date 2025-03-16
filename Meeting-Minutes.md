@@ -343,6 +343,7 @@ _**Sprint 2 Evaluation Discussion and Comments**_
 | Date               | Time               |
 |--------------------|--------------------|
 | [March 3rd, 2025](#march3) | 6:00pm - 7:00pm |
+| [March 15th, 2025](#march15) | 6:00pm - 6:30pm |
 ----------------------------
 
 #### <a name="march3"></a>[March 3rd, 2025](#march3)
@@ -359,10 +360,24 @@ _**Sprint 3 preliminary Planning**_
   - Finish up Candidate and Employer Portal – AJ 
   - Search Engine and Unit Testing – Sudip 
   - Recommendation Engine and Unit Testing – Ethan 
-  - Quizes - Sukhmeet & Bryce 
+  - Quizzes - Sukhmeet & Bryce 
   - Docker Production Environment – Colin 
 
+#### <a name="march15"></a>[March 15th, 2025](#march15)
 
+**Date**: March 15th, 2025  **Time**: 6:00pm - 6:30pm 
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Bryce Erichsen, AJ Manigque, Colin McDonell, Sudipta Dip
 
- 
+_**Sprint 3 Everyone Tasks Updates**_
 
+* AJ is working to complete the portals, writing unit and integration tests - probably completing it by Sunday.
+* AJ will be working on styling and architecture diagram.
+  * Suggestion to use Tailwind CSS for styling and margin borders
+* Bryce has a rough draft for the quizzes frontend, and has updated the created job with some validation - will be creating a pull request to merge it to development. Needs some input from backend.
+* Sukhmeet has made the improvements in Acc Management (personal details and error management for login and signup), and has almost completed the quiz backend APIs, currently working on tests and probably will have it completed by Sunday.
+  * Bryce and Sukhmeet to meet tomorrow and discuss the quiz frontend and backend
+* Colin got CD working by DockerHub, has some errors with Google Cloud. Will be working to complete it this weekend.
+* Sudip and Ethan have no updates.
+* Everyone - research on how to do Integration tests and Acceptance tests.
+
+***Internal Deadline - Wednesday for everyone to have the work completed by next meeting at 6:00 pm.***
