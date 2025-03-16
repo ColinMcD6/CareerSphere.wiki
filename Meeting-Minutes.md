@@ -343,6 +343,7 @@ _**Sprint 2 Evaluation Discussion and Comments**_
 | Date               | Time               |
 |--------------------|--------------------|
 | [March 3rd, 2025](#march3) | 6:00pm - 7:00pm |
+| [March 7th, 2025](#march7) | 8:30pm - 9:30pm |
 | [March 15th, 2025](#march15) | 6:00pm - 6:30pm |
 ----------------------------
 
@@ -362,6 +363,33 @@ _**Sprint 3 preliminary Planning**_
   - Recommendation Engine and Unit Testing – Ethan 
   - Quizzes - Sukhmeet & Bryce 
   - Docker Production Environment – Colin 
+
+#### <a name="march7"></a>[March 7th, 2025](#march7)
+
+**Date**: March 7th, 2025  **Time**: 8:30pm - 9:30pm  
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Bryce Erichsen, AJ Manigque, Colin McDonell, Sudipta Dip
+
+_**Preparing and Finalizing Presentation Slide for Technical Seminar**_
+
+- Introduction and Bootstrap (assigned to Ethan)
+- Zod, MongoDB & Mongoose (assigned to Bryce)
+- JWT & CORS (assigned to Sudip)
+- Hooks & Resend API (assigned to Sukhmeet)
+- Challenges & Testing Tools (assigned to AJ)
+- CI/CD & Deployment (assigned to Colin)
+- Slide formatting has been discussed as follows:
+  - Dark navy template adopted for consistency.
+  - All members to align slides with theme.
+
+_**Updates on Slide Content Work**_
+- Blocked by MongoDB Atlas IP whitelisting for Google Kubernetes Engine and GitHub secrets configured for credentials.
+- Authentication errors with Google Cloud; Sukhmeet is collaborating with Colin
+- Everyone has more or less completed their assigned part for the slide except Sudip for who CORS has been considered optional, however, JWT is a key element for the presentation. Sukhmeet to follow up with Sudip. (Note: it was completed at a later time)
+- CI/CD, SuperTest and deployment learnings should be emphasized on for the presentation
+
+_**Team Evaluation**_
+- It was discussed that only one group document for the team evaluation is required
+- AJ and Ethan has briefed about some key points of the six presentations of the first day and second day respectively
 
 #### <a name="march15"></a>[March 15th, 2025](#march15)
 
