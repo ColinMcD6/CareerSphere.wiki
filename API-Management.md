@@ -1,5 +1,3 @@
-## API Management (Routes)
-
 ### Account Management
 * SIGN UP API: POST /auth/signup
 * VERIFY EMAIL API: GET /auth/email/verify/:code
@@ -24,3 +22,10 @@
 ### Resumes
 * ADD RESUME: POST /resume/add
 * GET RESUME: GET /resume/:id
+
+### Quizzes
+* ADD QUIZ TO THE SPECIFIC JOB: POST /jobs/:id/quizzes
+* GET QUIZZES OF THE SPECIFIC JOB: GET /jobs/:id/quizzes
+* GET SPECIFIC QUIZ OF SEPCIFIC JOB: GET /jobs/:id/quizzes/:quizId
+* ADD CANDIDATE SUBMISSION RESPONSE TO SPECIFIC QUIZ: POST /jobs/:id/quizzes/:quizId/submissions
+# GET SUBMISSIONS ON SPECIFIC QUIZ: GET /jobs/:id/quizzes/:quizId/submissions
