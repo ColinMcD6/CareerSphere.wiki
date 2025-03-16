@@ -28,4 +28,4 @@
 * GET QUIZZES OF THE SPECIFIC JOB: GET /jobs/:id/quizzes
 * GET SPECIFIC QUIZ OF SEPCIFIC JOB: GET /jobs/:id/quizzes/:quizId
 * ADD CANDIDATE SUBMISSION RESPONSE TO SPECIFIC QUIZ: POST /jobs/:id/quizzes/:quizId/submissions
-# GET SUBMISSIONS ON SPECIFIC QUIZ: GET /jobs/:id/quizzes/:quizId/submissions
+* GET SUBMISSIONS ON SPECIFIC QUIZ: GET /jobs/:id/quizzes/:quizId/submissions
