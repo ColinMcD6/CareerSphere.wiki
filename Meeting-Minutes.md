@@ -345,6 +345,7 @@ _**Sprint 2 Evaluation Discussion and Comments**_
 | [March 3rd, 2025](#march3) | 6:00pm - 7:00pm |
 | [March 7th, 2025](#march7) | 8:30pm - 9:30pm |
 | [March 15th, 2025](#march15) | 6:00pm - 6:30pm |
+| [March 19th, 2025](#march19) | 6:00pm - 7:30pm |
 ----------------------------
 
 #### <a name="march3"></a>[March 3rd, 2025](#march3)
@@ -409,3 +410,38 @@ _**Sprint 3 Everyone Tasks Updates**_
 * Everyone - research on how to do Integration tests and Acceptance tests.
 
 ***Internal Deadline - Wednesday for everyone to have the work completed by next meeting at 6:00 pm.***
+
+#### <a name="march19"></a>[March 19th, 2025](#march19)
+
+**Date**: March 19th, 2025  **Time**: 6:00pm - 7:30pm 
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Bryce Erichsen, AJ Manigque, Colin McDonell, Sudipta Dip
+
+_**Sprint 3 Everyone Tasks Updates**_
+
+**Sukhmeet**
+- Quizzing backend is done
+- Completed unit testing for backend
+- 6 integration tests are complete
+
+**Bryce**
+- Quizzing frontend is done
+- Set up MongoDB container to run on GitHub actions
+
+**AJ**
+- Mostly finished with portals
+- Finished writing unit tests
+
+**Sudip**
+- Almost done with search feature
+- Remaining work needs to be done on frontend
+
+**Ethan**
+- Almost to done with recommendation engine
+- Ran into issues with Zod but they were resolved during the meeting
+
+**Colin**
+- GKE frontend accessible but not getting proper responses from the backend. Putting aside this task for now since not required for Sprint 3
+- CD pipeline to Docker hub complete. Working on making a docker compose file to use pushed images
+- Will create architecture diagram
+
+***Next meeting is March 20th, 2025 at 11:30am***
