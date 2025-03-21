@@ -59,3 +59,17 @@ As a candidate, I should be able to view job postings so that I can be informed 
 As a candidate, I should be able to apply to a job listing by uploading my resume so that the employer knows that I want the position.
 
 ![Apply to Job Postings Flow](https://github.com/ColinMcD6/CareerSphere/blob/6ad0b08b9c23b94ea6e62e96e682c6fde90d1ca2/documentation/Sequence%20Diagrams/Candidates%20can%20apply%20for%20Job-%20.png)
+
+# Quizzes for Job Postings
+
+![Employers create quizzes, candidates attempt quiz, get scored and employer can see results in leaderboard](https://github.com/ColinMcD6/CareerSphere/blob/d527e05b7e002029e8c0560b790be16911b69ecd/documentation/Sequence%20Diagrams/Quizzes%20-%20Sequence%20Diagram.png)
+
+# Recommendation Engine
+
+![Update user preference when candidate applies for job](https://github.com/ColinMcD6/CareerSphere/blob/d527e05b7e002029e8c0560b790be16911b69ecd/documentation/Sequence%20Diagrams/Job%20recommendation%20feature%20apply.png)
+
+![Sorting the job posting based on preferences](https://github.com/ColinMcD6/CareerSphere/blob/d527e05b7e002029e8c0560b790be16911b69ecd/documentation/Sequence%20Diagrams/Job%20recommendation%20feature%20jobs.png)
+
+# Search Engine
+
+![Search for job and display specific matches](https://github.com/ColinMcD6/CareerSphere/blob/d527e05b7e002029e8c0560b790be16911b69ecd/documentation/Sequence%20Diagrams/Job%20search%20feature.png)
