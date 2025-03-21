@@ -346,6 +346,7 @@ _**Sprint 2 Evaluation Discussion and Comments**_
 | [March 7th, 2025](#march7) | 8:30pm - 9:30pm |
 | [March 15th, 2025](#march15) | 6:00pm - 6:30pm |
 | [March 19th, 2025](#march19) | 6:00pm - 7:30pm |
+| [March 20th, 2025](#march20) | 8:00pm - 9:30pm |
 ----------------------------
 
 #### <a name="march3"></a>[March 3rd, 2025](#march3)
@@ -445,3 +446,24 @@ _**Sprint 3 Everyone Tasks Updates**_
 - Will create architecture diagram
 
 ***Next meeting is March 20th, 2025 at 11:30am***
+
+#### <a name="march20"></a>[March 20th, 2025](#march20)
+
+**Date**: March 20th, 2025  **Time**: 8:00pm - 9:30pm 
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Bryce Erichsen, AJ Manigque, Colin McDonell, Sudipta Dip
+
+_**Sprint 3 Final Task**_
+
+Features have been completed. All members are task to create test and add more documentation.
+
+Ethan - preferences unit tests and integration tests.
+
+AJ - job posting, application (resume, candidate, employer portal)
+
+Bryce - view job posting routes integration tests
+
+Sukhmeet - job posting, Quizzes, submission and leader board
+
+Sudip - search engine unit test (test plan document). Acceptance tests for all features
+
+Colin - merge the deployment and make dockers work
