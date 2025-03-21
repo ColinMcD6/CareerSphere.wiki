@@ -18,6 +18,15 @@
 ### Jobs Applications
 * APPLY FOR JOB: POST /job/applications/apply
 * CHECK APPLICATIONS: GET /job/applications/all/query?employer_id={empId}&job_id={jobId}
+* GET APPLICATION: GET /job/applications/:id
+* DELETE APPLICATIONS: DELETE /job/applications/delete/:id
+
+### Save Jobs
+* SAVE JOB: POST /job/save
+* UNSAVE: DELETE /job/save/:id
+* GET SAVE: GET /job/save/query## 
+
+
 
 ### Resumes
 * ADD RESUME: POST /resume/add
