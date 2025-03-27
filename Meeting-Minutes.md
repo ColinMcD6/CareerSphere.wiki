@@ -488,7 +488,7 @@ Colin - merge the deployment and make dockers work
 - Implementation of GitHub security scanning.
 
 **TA Feedback on Sprint 3 evaluation:**
-- CUI consistency in styling, messages, and elements.
+- UI consistency in styling, messages, and elements.
 - Remove unnecessary content (e.g., “Correct answer” in quizzes).
 
 **Technical Decisions:**
