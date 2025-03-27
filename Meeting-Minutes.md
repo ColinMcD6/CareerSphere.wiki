@@ -492,14 +492,14 @@ Colin - merge the deployment and make dockers work
 - Remove unnecessary content (e.g., “Correct answer” in quizzes).
 
 **Technical Decisions:**
-****DAO Layer Implementation****
+***DAO Layer Implementation***
     - All database interactions must be done through DAO layer.
     - Services should not directly access models/Mongoose.
     - Helps with maintainability and future scalability.
-****UI Improvements****
+***UI Improvements***
     - Not a major focus for Sprint 4 unless time permits.
     - Any improvements should focus on polish and consistency rather than new features.
-****Load Testing Strategy****
+***Load Testing Strategy***
     - Use JMeter to simulate multiple users/API requests.
     - Initially on local machines, with option to migrate to Google Cloud if deployed early.
 
