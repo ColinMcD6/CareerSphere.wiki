@@ -477,7 +477,7 @@ Colin - merge the deployment and make dockers work
 
 #### <a name="mar23"></a>[March 23rd, 2025](#mar23)
 
-**Date**: March 23rd, 2025  **Time**: 6:00pm - 6:45pm
+**Date**: March 23rd, 2025  **Time**: 6:00pm - 6:45pm  
 **Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Sudipta Dip, Bryce Erichsen, AJ Manigque, Colin McDonell  
 
 **Sprint Deliverables Discussed:**
