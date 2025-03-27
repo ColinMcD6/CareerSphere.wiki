@@ -3,6 +3,7 @@
 * [Sprint 1](#Sprint1)
 * [Sprint 2](#Sprint2)
 * [Sprint 3](#Sprint3)
+* [Sprint 4](#Sprint4)
 
 --------------------------------------------------------------------------------------------------------------
 
@@ -467,3 +468,44 @@ Sukhmeet - job posting, Quizzes, submission and leader board
 Sudip - search engine unit test (test plan document). Acceptance tests for all features
 
 Colin - merge the deployment and make dockers work
+
+### <a name="Sprint4"></a>[Sprint 4](#Sprint4)
+| Date               | Time               |
+|--------------------|--------------------|
+| [March 23rd, 2025](#mar23) | 6:00pm - 6:45pm |
+----------------------------
+
+#### <a name="mar23"></a>[March 23rd, 2025](#mar23)
+
+**Date**: March 23rd, 2025  **Time**: 6:00pm - 6:45pm
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Sudipta Dip, Bryce Erichsen, AJ Manigque, Colin McDonell  
+
+**Sprint Deliverables Discussed:**
+- Code refactoring and restructuring using a DAO (Data Access Object) layer.
+- Load testing.
+- Integration of CI/CD pipeline with Google Cloud.
+- Ensuring 100% test coverage.
+- Implementation of GitHub security scanning.
+
+**TA Feedback on Sprint 3 evaluation:**
+- CUI consistency in styling, messages, and elements.
+- Remove unnecessary content (e.g., “Correct answer” in quizzes).
+
+**Technical Decisions:**
+****DAO Layer Implementation****
+    - All database interactions must be done through DAO layer.
+    - Services should not directly access models/Mongoose.
+    - Helps with maintainability and future scalability.
+****UI Improvements****
+    - Not a major focus for Sprint 4 unless time permits.
+    - Any improvements should focus on polish and consistency rather than new features.
+****Load Testing Strategy****
+    - Use JMeter to simulate multiple users/API requests.
+    - Initially on local machines, with option to migrate to Google Cloud if deployed early.
+
+**Task Breakdown:**
+- Code refactoring: AJ and Bryce
+- CI/CD & Google Cloud Deployment: Colin
+- Security Scanning Setup: Sudip
+- Load testing: Sukhmeet
+- Testing and coverage: Ethan
