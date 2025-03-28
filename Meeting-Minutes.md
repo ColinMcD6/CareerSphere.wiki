@@ -348,6 +348,7 @@ _**Sprint 2 Evaluation Discussion and Comments**_
 | [March 15th, 2025](#march15) | 6:00pm - 6:30pm |
 | [March 19th, 2025](#march19) | 6:00pm - 7:30pm |
 | [March 20th, 2025](#march20) | 8:00pm - 9:30pm |
+| [March 21st, 2025](#march21) | 1:00pm - 1:30pm |
 ----------------------------
 
 #### <a name="march3"></a>[March 3rd, 2025](#march3)
@@ -469,11 +470,26 @@ Sudip - search engine unit test (test plan document). Acceptance tests for all f
 
 Colin - merge the deployment and make dockers work
 
+#### <a name="march21"></a>[March 21th, 2025](#march21)
+
+**Date**: March 21st, 2025  **Time**: 1:00pm - 1:30pm  
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Bryce Erichsen, AJ Manigque, Colin McDonell, Shayan Daneshvar
+
+_**Sprint 3 Evaluation Discussion and Comments**_
+
+- Simplify UI changes
+- Remove alerts and update error notifications
+- Add data layer, which will interact with the database
+- Improve quality code
+- Improve UI (margins, centering, try to add features)
+
+
 ### <a name="Sprint4"></a>[Sprint 4](#Sprint4)
 | Date               | Time               |
 |--------------------|--------------------|
 | [March 23rd, 2025](#mar23) | 6:00pm - 6:45pm |
 | [March 26th, 2025](#mar26) | 6:00pm - 6:30pm |
+| [March 27th, 2025](#mar27) | 6:00pm - 6:30pm |
 ----------------------------
 
 #### <a name="mar23"></a>[March 23rd, 2025](#mar23)
@@ -535,3 +551,16 @@ _**Progress Updates**_
 **Sudip**
 - Working on security analysis
 - Will implement GitHub action with Sonar Cloud
+
+
+#### <a name="mar27"></a>[March 27th, 2025](#mar27)
+
+**Date**: March 26th, 2025  **Time**: 6:00pm - 6:30pm  
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Sudipta Dip, Bryce Erichsen, AJ Manigque, Colin McDonell
+
+_**Progress Updates**_
+
+- Refactor Fronted to fit coding styles
+- Add security analysis
+- Merge everything into main
+- Fix problem
