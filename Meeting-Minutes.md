@@ -473,6 +473,7 @@ Colin - merge the deployment and make dockers work
 | Date               | Time               |
 |--------------------|--------------------|
 | [March 23rd, 2025](#mar23) | 6:00pm - 6:45pm |
+| [March 26th, 2025](#mar26) | 6:00pm - 6:30pm |
 ----------------------------
 
 #### <a name="mar23"></a>[March 23rd, 2025](#mar23)
@@ -509,3 +510,28 @@ Colin - merge the deployment and make dockers work
 - Security Scanning Setup: Sudip
 - Load testing: Sukhmeet
 - Testing and coverage: Ethan
+
+#### <a name="mar26"></a>[March 26th, 2025](#mar26)
+
+**Date**: March 26th, 2025  **Time**: 6:00pm - 6:30pm  
+**Participants**: Sukhmeet Singh Hora, Ethan Lapkin, Sudipta Dip, Bryce Erichsen, AJ Manigque, Colin McDonell
+
+_**Progress Updates**_
+
+**Ethan**
+- Working on acceptance tests.
+- Once acceptance tests are done, will be working on unit tests to increase test coverage
+
+**Bryce**
+- Finished adding DAO layer for database accesses
+
+**AJ**
+- Will work on coding standards and UI improvements
+
+**Sukhmeet**
+- Load testing is working
+- Will work to include more API routes
+
+**Sudip**
+- Working on security analysis
+- Will implement GitHub action with Sonar Cloud
